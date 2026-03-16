@@ -1,22 +1,22 @@
 import { Produto } from "./Produto";
 
 export class ProdutosEstoque extends Produto {
-  private _peso: number;
+  private _quantidade: number;
 
-  constructor(id: number, nome: string, preco: number, categoria: string, peso: number) {
+  constructor(id: number, nome: string, preco: number, categoria: string, quantidade: number) {
     super(id, nome, preco, categoria);
-    this._peso = peso;
+    this._quantidade = quantidade;
   }
 
-  public get peso(): number {
-    return this._peso;
+  public get quantidade(): number {
+    return this._quantidade;
   }
-  public set peso(peso: number) {
-    this._peso = peso;
+  public set quantidade(quantidade: number) {
+    this._quantidade = quantidade;
   }
 
   public visualizar(): void {
     super.visualizar();
-    console.log(`Peso: ${this._peso} Kg`)
+    console.log(`quantidade: ${this._quantidade}`)
   }
 }
