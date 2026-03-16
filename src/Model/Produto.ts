@@ -48,7 +48,7 @@ export abstract class Produto {
     console.log("******************************");
     console.log(`ID:${this._id}`);
     console.log(`Nome: ${this._nome}`);
-    console.log(`Preço: ${this.preco}`);
+    console.log(`Preço: R$ ${this.preco.toFixed(2)}`);
     console.log(`Categoria: ${this.categoria}`);
 
   }
