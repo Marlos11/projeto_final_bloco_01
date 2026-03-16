@@ -56,7 +56,7 @@ export function main() {
 
 export function sobre(): void {
   console.log("\n*****************************************************");
-  console.log("Projeto Desenvolvido por:Marlos Granklin");
+  console.log("Projeto Desenvolvido por:Marlos Franklin");
   console.log("Generation Brasil - marloss@genstudents.or");
   console.log("https://github.com/Marlos11");
   console.log("*****************************************************");
